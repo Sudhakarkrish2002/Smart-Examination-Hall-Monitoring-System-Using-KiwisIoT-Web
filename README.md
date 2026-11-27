@@ -208,4 +208,4 @@ The Smart Examination Hall Monitoring System using IoT demonstrates how NodeMCU 
 
 The system provides real-time sensor monitoring and centralized data visualization, creating a foundation for further development of smart educational monitoring solutions.
 
-Hackster link : 
+Hackster link : https://www.hackster.io/sudhakarnatarajan501/smart-examination-hall-monitoring-system-using-kiwisiot-web-80fe16
